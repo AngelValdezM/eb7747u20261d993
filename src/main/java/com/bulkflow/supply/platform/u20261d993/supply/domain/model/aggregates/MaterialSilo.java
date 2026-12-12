@@ -3,7 +3,9 @@ package com.bulkflow.supply.platform.u20261d993.supply.domain.model.aggregates;
 import com.bulkflow.supply.platform.u20261d993.shared.domain.model.valueobjects.MaterialQuantity;
 import com.bulkflow.supply.platform.u20261d993.supply.domain.model.valueobjects.SiloCode;
 import com.bulkflow.supply.platform.u20261d993.supply.domain.model.valueobjects.SiloStatus;
+import lombok.Getter;
 
+@Getter
 public class MaterialSilo {
     private Long id;
     private SiloCode siloCode;
