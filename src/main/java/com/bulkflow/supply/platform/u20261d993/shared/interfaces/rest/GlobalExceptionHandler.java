@@ -1,7 +1,7 @@
-package com.acme.center.platform.shared.interfaces.rest;
+package com.bulkflow.supply.platform.u20261d993.shared.interfaces.rest;
 
-import com.acme.center.platform.shared.application.result.ApplicationError;
-import com.acme.center.platform.shared.interfaces.rest.transform.ProblemDetailFromApplicationErrorAssembler;
+import com.bulkflow.supply.platform.u20261d993.shared.application.result.ApplicationError;
+import com.bulkflow.supply.platform.u20261d993.shared.interfaces.rest.transform.ProblemDetailFromApplicationErrorAssembler;
 import org.jspecify.annotations.NullMarked;
 import org.springframework.context.i18n.LocaleContextHolder;
 import org.springframework.http.HttpStatus;
