@@ -2,6 +2,7 @@ package com.acme.center.platform.shared.interfaces.rest.transform;
 
 import com.acme.center.platform.shared.application.result.ApplicationError;
 import com.acme.center.platform.shared.application.result.Result;
+import com.bulkflow.supply.platform.u20261d993.shared.interfaces.rest.transform.ApplicationError;
 import org.jspecify.annotations.NullMarked;
 import org.springframework.http.HttpStatusCode;
 import org.springframework.http.ResponseEntity;
@@ -29,7 +30,7 @@ public final class ResponseEntityAssembler {
      * @return response entity for success or failure
      */
     public static <T, R> ResponseEntity<?> toResponseEntityFromResult(
-            Result<T, ApplicationError> result,
+            Result<T, com.bulkflow.supply.platform.u20261d993.shared.interfaces.rest.transform.ApplicationError> result,
             Function<T, R> successResourceAssembler,
             HttpStatusCode successStatus
     ) {
