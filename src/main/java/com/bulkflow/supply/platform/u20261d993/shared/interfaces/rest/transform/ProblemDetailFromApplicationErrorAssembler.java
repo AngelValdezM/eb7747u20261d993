@@ -1,6 +1,6 @@
-package com.acme.center.platform.shared.interfaces.rest.transform;
+package com.bulkflow.supply.platform.u20261d993.shared.interfaces.rest.transform;
 
-import com.acme.center.platform.shared.application.result.ApplicationError;
+import com.bulkflow.supply.platform.u20261d993.shared.application.result.ApplicationError;
 import org.jspecify.annotations.NullMarked;
 import org.jspecify.annotations.Nullable;
 import org.springframework.context.i18n.LocaleContextHolder;
@@ -15,9 +15,7 @@ import java.util.Locale;
 import java.util.MissingResourceException;
 import java.util.ResourceBundle;
 
-/**
- * Assembler for transforming {@link ApplicationError} instances into RFC 9457 {@link ProblemDetail} responses.
- */
+
 @NullMarked
 public final class ProblemDetailFromApplicationErrorAssembler {
 
@@ -27,12 +25,7 @@ public final class ProblemDetailFromApplicationErrorAssembler {
     private ProblemDetailFromApplicationErrorAssembler() {
     }
 
-    /**
-     * Transforms an {@link ApplicationError} into a Spring {@link ProblemDetail}.
-     *
-     * @param error the application error to transform
-     * @return the assembled ProblemDetail
-     */
+
     public static ProblemDetail toProblemDetailFromApplicationError(ApplicationError error) {
         HttpStatusCode status = toStatusFromErrorCode(error.code());
         String localizedMessage = toLocalizedMessageFromApplicationError(error);

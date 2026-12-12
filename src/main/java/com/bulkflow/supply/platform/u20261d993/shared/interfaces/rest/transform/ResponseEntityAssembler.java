@@ -1,7 +1,6 @@
-package com.acme.center.platform.shared.interfaces.rest.transform;
+package com.bulkflow.supply.platform.u20261d993.shared.interfaces.rest.transform;
 
-import com.acme.center.platform.shared.application.result.ApplicationError;
-import com.acme.center.platform.shared.application.result.Result;
+import com.bulkflow.supply.platform.u20261d993.shared.application.result.Result;
 import org.jspecify.annotations.NullMarked;
 import org.springframework.http.HttpStatusCode;
 import org.springframework.http.ResponseEntity;
@@ -17,18 +16,7 @@ public final class ResponseEntityAssembler {
     private ResponseEntityAssembler() {
     }
 
-    /**
-     * Converts a Result into an HTTP response using the provided success resource assembler.
-     * Failure responses are delegated to ProblemDetailFromApplicationErrorAssembler.
-     *
-     * @param result the application result
-     * @param successResourceAssembler function that maps success value to response resource
-     * @param successStatus HTTP status to use for successful responses
-     * @param <T> success value type
-     * @param <R> success response resource type
-     * @return response entity for success or failure
-     */
-    public static <T, R> ResponseEntity<?> toResponseEntityFromResult(
+    public static <T, R, ApplicationError> ResponseEntity<?> toResponseEntityFromResult(
             Result<T, ApplicationError> result,
             Function<T, R> successResourceAssembler,
             HttpStatusCode successStatus
